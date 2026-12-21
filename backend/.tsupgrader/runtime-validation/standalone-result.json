@@ -1,0 +1,147 @@
+{
+  "planHash": "df62e9f080863d6f456836e67ebe18a064d37d6337c8710b029431d7352b9dc3",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-21T12:53:10.2690080Z",
+  "retryCount": 4,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 8530,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "backend-typescript-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E backend@1.0.0 build\r\n\u003E tsc\r\n\r\n",
+        "durationMs": 1374
+      },
+      {
+        "name": "backend-tests",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E backend@1.0.0 test\r\n\u003E tsx --test test/**/*.test.ts\r\n\r\nTAP version 13\r\n# Subtest: uses NetSettle heap settlement order\r\nok 1 - uses NetSettle heap settlement order\r\n  ---\r\n  duration_ms: 1.8937\r\n  type: \u0027test\u0027\r\n  ...\r\n# Subtest: handles two debtors and a creditor\r\nok 2 - handles two debtors and a creditor\r\n  ---\r\n  duration_ms: 0.3758\r\n  type: \u0027test\u0027\r\n  ...\r\n1..2\r\n# tests 2\r\n# suites 0\r\n# pass 2\r\n# fail 0\r\n# cancelled 0\r\n# skipped 0\r\n# todo 0\r\n# duration_ms 182.6131\r\n",
+        "durationMs": 813
+      },
+      {
+        "name": "backend-root-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\nSERVER LIVE\n--- server output ---\n\r\n\u003E backend@1.0.0 start\r\n\u003E node dist/script.js\r\n\r\n\u25C7 injected env (7) from .env\r\nServer live: http://localhost:8080\r\n",
+        "durationMs": 1551
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "ci"
+        ],
+        "cwd": "C:\\Users\\ankus\\Desktop\\Netsettle-next\\NetSettle-TS-Next\\backend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v22.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.9.8",
+        "cleanup": {
+          "RootProcessId": 15436,
+          "Completed": true,
+          "ProcessesObserved": 15,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "backend-typescript-build",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\ankus\\Desktop\\Netsettle-next\\NetSettle-TS-Next\\backend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v22.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.9.8",
+        "cleanup": {
+          "RootProcessId": 4740,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "backend-tests",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\ankus\\Desktop\\Netsettle-next\\NetSettle-TS-Next\\backend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v22.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.9.8",
+        "cleanup": {
+          "RootProcessId": 12040,
+          "Completed": true,
+          "ProcessesObserved": 9,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "backend-root-200",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "start"
+        ],
+        "cwd": "C:\\Users\\ankus\\Desktop\\Netsettle-next\\NetSettle-TS-Next\\backend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v22.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.9.8",
+        "cleanup": {
+          "RootProcessId": 20608,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}

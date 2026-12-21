@@ -1,0 +1,207 @@
+{
+  "planHash": "dae3c12d277c303310f89ea1b4911d1c15cea1f2540a1d349e52ed9c74d25b22",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-21T12:52:53.2938446Z",
+  "retryCount": 4,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 52849,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "next-production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E netsettle-ts-next@0.1.0 build\r\n\u003E next build\r\n\r\n\u25B2 Next.js 16.5.3 (Turbopack)\r\n- Environments: .env\r\n\u2713 Running next.config.ts took 43ms\r\n- Cache Components enabled\r\n- Partial Prefetching enabled\r\n\r\n  Creating an optimized production build ...\r\n\u2713 Compiled successfully in 2.2s\r\n  Running TypeScript ...\r\n  Finished TypeScript in 1924ms ...\r\n  Collecting page data using 13 workers ...\r\n  Generating static pages using 13 workers (0/12) ...\r\n  Generating static pages using 13 workers (3/12) \r\n  Generating static pages using 13 workers (6/12) \r\n  Generating static pages using 13 workers (9/12) \r\n\u2713 Generating static pages using 13 workers (12/12) in 703ms\r\n  Finalizing page optimization ...\r\n\r\nRoute (app)\r\n\u250C \u25CB /\r\n\u251C \u25CB /_not-found\r\n\u251C \u25CB /dashboard\r\n\u251C   /edittrip/[tripcode]\r\n\u2502 \u2514 \u25D0 /edittrip/[tripcode]\r\n\u251C \u25CB /login\r\n\u251C \u25CB /new-trip\r\n\u251C \u25CB /resetpass\r\n\u251C \u25CB /setpass\r\n\u251C \u25CB /settleup\r\n\u2514 \u25CB /signup\r\n\r\n\r\n\u25CB  (Static)             prerendered as static content\r\n\u25D0  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content\r\n\r\n",
+        "durationMs": 7320
+      },
+      {
+        "name": "frontend-lint",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E netsettle-ts-next@0.1.0 lint\r\n\u003E eslint\r\n\r\n",
+        "durationMs": 4374
+      },
+      {
+        "name": "frontend-tests",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E netsettle-ts-next@0.1.0 test\r\n\u003E node --test test/api.test.js\r\n\r\nTAP version 13\r\n# Subtest: frontend API fallback is a usable local backend URL\r\nok 1 - frontend API fallback is a usable local backend URL\r\n  ---\r\n  duration_ms: 0.6905\r\n  type: \u0027test\u0027\r\n  ...\r\n1..1\r\n# tests 1\r\n# suites 0\r\n# pass 1\r\n# fail 0\r\n# cancelled 0\r\n# skipped 0\r\n# todo 0\r\n# duration_ms 83.16\r\n",
+        "durationMs": 510
+      },
+      {
+        "name": "frontend-home-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/app_globals_0yg4wg8plh8sv.css\u0022 data-precedence=\u0022next_static/chunks/app_globals_0yg4wg8plh8sv.css\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_0e27i7-3y4qvy._.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_090k2jmam7qwg.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/1q96_modules_next_dist_compiled_react-dom_cjs_react-dom_development_1sqry0_53krp4.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1qbtdezxzgjrw._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_0b8pxyeiy7d15._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_client_0z3830vciduov._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_%40swc_helpers_cjs_1r9vbqwj2323d._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_1anvha4rlo79g._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-_0s0pk1o31ix7q._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_219uq1sj0q91c._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_07s8pfkxxs4p1._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/app_02otrsijrg7r4._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003ENetSettle\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Track shared trip expenses and settle balances.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/favicon.ico?favicon.117ezoe8m31dk.ico\u0022 sizes=\u002248x48\u0022 type=\u0022image/x-icon\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_build_polyfills_polyfill-nomodule.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cnav class=\u0022navbar\u0022\u003E\u003Ca class=\u0022brand\u0022 href=\u0022/\u0022\u003ENetSettle\u003C/a\u003E\u003Cdiv class=\u0022navlinks\u0022\u003E\u003Ca href=\u0022/login\u0022\u003ELogin\u003C/a\u003E\u003Ca href=\u0022/signup\u0022\u003ESign up\u003C/a\u003E\u003C/div\u003E\u003C/nav\u003E\u003Cmain\u003E\u003C!--\u0026--\u003E\u003Cdiv class=\u0022home-page\u0022\u003E\u003Csection class=\u0022hero-section\u0022\u003E\u003Cdiv class=\u0022hero-copy\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003EShared trips, simpler math\u003C/p\u003E\u003Ch1\u003ESplit the cost.\u003Cbr/\u003E\u003Cspan\u003EKeep the good part.\u003C/span\u003E\u003C/h1\u003E\u003Cp class=\u0022hero-lede\u0022\u003ENetSettle keeps group expenses clear, calculates who owes what, and makes settling up feel considerably less awkward.\u003C/p\u003E\u003Cdiv class=\u0022hero-actions\u0022\u003E\u003Ca class=\u0022button\u0022 href=\u0022/signup\u0022\u003ECreate an account\u003C/a\u003E\u003Ca class=\u0022text-link\u0022 href=\u0022/login\u0022\u003EI already have an account \u2192\u003C/a\u003E\u003C/div\u003E\u003C/div\u003E\u003Cdiv class=\u0022hero-ledger\u0022 aria-label=\u0022Example trip balance\u0022\u003E\u003Cdiv class=\u0022ledger-top\u0022\u003E\u003Cdiv\u003E\u003Cspan\u003EWeekend in Goa\u003C/span\u003E\u003Cstrong\u003E\u20B918,460\u003C/strong\u003E\u003C/div\u003E\u003Cspan class=\u0022status-pill\u0022\u003EActive trip\u003C/span\u003E\u003C/div\u003E\u003Cdiv class=\u0022ledger-people\u0022\u003E\u003Cdiv\u003E\u003Cspan class=\u0022avatar coral\u0022\u003EA\u003C/span\u003E\u003Cdiv\u003E\u003Cstrong\u003EAnika\u003C/strong\u003E\u003Csmall\u003EPaid \u20B97,840\u003C/small\u003E\u003C/div\u003E\u003Cb class=\u0022positive\u0022\u003E\u002B\u20B92,690\u003C/b\u003E\u003C/div\u003E\u003Cdiv\u003E\u003Cspan class=\u0022avatar blue\u0022\u003ER\u003C/span\u003E\u003Cdiv\u003E\u003Cstrong\u003ERohan\u003C/strong\u003E\u003Csmall\u003EPaid \u20B96,120\u003C/small\u003E\u003C/div\u003E\u003Cb class=\u0022negative\u0022\u003E\u2212\u20B91,420\u003C/b\u003E\u003C/div\u003E\u003Cdiv\u003E\u003Cspan class=\u0022avatar gold\u0022\u003EM\u003C/span\u003E\u003Cdiv\u003E\u003Cstrong\u003EMira\u003C/strong\u003E\u003Csmall\u003EPaid \u20B94,500\u003C/small\u003E\u003C/div\u003E\u003Cb class=\u0022negative\u0022\u003E\u2212\u20B91,270\u003C/b\u003E\u003C/div\u003E\u003C/div\u003E\u003Cdiv class=\u0022ledger-footer\u0022\u003E\u003Cspan\u003ENext settlement\u003C/span\u003E\u003Cstrong\u003ERohan \u2192 Anika \u00B7 \u20B91,420\u003C/strong\u003E\u003C/div\u003E\u003C/div\u003E\u003C/section\u003E\u003Csection class=\u0022feature-section\u0022\u003E\u003Cdiv class=\u0022section-heading\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003EHow it works\u003C/p\u003E\u003Ch2\u003EThree steps, no spreadsheet\u003C/h2\u003E\u003C/div\u003E\u003Cdiv class=\u0022feature-grid\u0022\u003E\u003Carticle\u003E\u003Cspan\u003E01\u003C/span\u003E\u003Ch3\u003EMake the trip\u003C/h3\u003E\u003Cp\u003ECreate a shared trip and invite friends with a short trip code.\u003C/p\u003E\u003C/article\u003E\u003Carticle\u003E\u003Cspan\u003E02\u003C/span\u003E\u003Ch3\u003EAdd what happened\u003C/h3\u003E\u003Cp\u003ERecord who paid, what it was for, and keep a clear expense trail.\u003C/p\u003E\u003C/article\u003E\u003Carticle\u003E\u003Cspan\u003E03\u003C/span\u003E\u003Ch\n\u2026[truncated]",
+        "durationMs": 72
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "ci"
+        ],
+        "cwd": "C:\\Users\\ankus\\Desktop\\Netsettle-next\\NetSettle-TS-Next",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v22.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.9.8",
+        "cleanup": {
+          "RootProcessId": 11068,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "devServer",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "cwd": "C:\\Users\\ankus\\Desktop\\Netsettle-next\\NetSettle-TS-Next",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v22.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.9.8",
+        "cleanup": {
+          "RootProcessId": 9736,
+          "Completed": true,
+          "ProcessesObserved": 14,
+          "ProcessesTerminated": 8,
+          "Failure": null
+        }
+      },
+      {
+        "source": "next-production-build",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\ankus\\Desktop\\Netsettle-next\\NetSettle-TS-Next",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v22.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.9.8",
+        "cleanup": {
+          "RootProcessId": 21384,
+          "Completed": true,
+          "ProcessesObserved": 28,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "frontend-lint",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "C:\\Users\\ankus\\Desktop\\Netsettle-next\\NetSettle-TS-Next",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v22.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.9.8",
+        "cleanup": {
+          "RootProcessId": 30632,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "frontend-tests",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\ankus\\Desktop\\Netsettle-next\\NetSettle-TS-Next",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v22.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.9.8",
+        "cleanup": {
+          "RootProcessId": 16444,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "frontend-home-200",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "cwd": "C:\\Users\\ankus\\Desktop\\Netsettle-next\\NetSettle-TS-Next",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v22.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.9.8",
+        "cleanup": {
+          "RootProcessId": 24200,
+          "Completed": true,
+          "ProcessesObserved": 4,
+          "ProcessesTerminated": 4,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
